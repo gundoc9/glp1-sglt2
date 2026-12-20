@@ -2,7 +2,7 @@
 
 Twelve perioperative questions on GLP-1 agonists (including tirzepatide) and SGLT2 inhibitors, put to six AI models three times each through OpenRouter. Every answer is placed by whose guidance the model named, US on the left and UK on the right, and set against the 2025 and 2026 references.
 
-Live page: https://gundoc9.github.io/glp1-sglt2/
+Live page: https://ganeshsivasankara.com/glp1-sglt2/
 
 ## What is in the page
 
